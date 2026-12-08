@@ -1,0 +1,6 @@
+[
+  { "email": "sinhvien.example@example.com", "fullName": "Thay bằng tên của bạn", "password": "ThayAdmin@2026", "roles": ["super-admin"] },
+  { "email": "quanly.example@example.com", "fullName": "Thay bằng tên thành viên nhóm", "password": "ThayManager@2026", "roles": ["user-manager"] },
+  { "email": "kiemtoan.example@example.com", "fullName": "Thay bằng tên thành viên nhóm", "password": "ThayAuditor@2026", "roles": ["auditor"] },
+  { "email": "thanhvien.example@example.com", "fullName": "Thay bằng tên thành viên", "password": "ThayMember@2026", "roles": ["member", "tro-giang"] }
+]

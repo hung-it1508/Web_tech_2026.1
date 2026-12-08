@@ -1,0 +1,18 @@
+[build]
+  command = "cd backend && bun install --frozen-lockfile"
+  publish = "frontend"
+
+[build.environment]
+  NODE_VERSION = "22"
+  BUN_VERSION = "1.4.4"
+
+[functions]
+  directory = "backend/netlify"
+  node_bundler = "esbuild"
+  external_node_modules = ["express", "mongoose"]
+
+[[redirects]]
+  from = "/api/v1/*"
+  to = "/.netlify/functions/rbac/api/v1/:splat"
+  status = 200
+  force = true
