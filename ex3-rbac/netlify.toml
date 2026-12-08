@@ -1,10 +1,9 @@
 [build]
-  command = "cd backend && bun install --frozen-lockfile"
+  command = "cd backend && npx --yes bun@1.4.4 install --frozen-lockfile"
   publish = "frontend"
 
 [build.environment]
   NODE_VERSION = "22"
-  BUN_VERSION = "1.4.4"
 
 [functions]
   directory = "backend/netlify"
